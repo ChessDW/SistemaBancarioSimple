@@ -1,93 +1,71 @@
-# Gestor Bancario
+# 🏦 Gestor Bancario
 
-## Descripción
+## 📌 Descripción
 
-Aplicación desarrollada en Java para la gestión de cuentas bancarias, implementando principios de Programación Orientada a Objetos (POO) y estructuras de datos de la colección de Java.
+Aplicación desarrollada en **Java** para la gestión de cuentas bancarias, aplicando principios de Programación Orientada a Objetos (POO) y estructuras de datos con colecciones de Java.
 
-## Características
+---
 
-* Creación y administración de cuentas bancarias.
-* Soporte para cuentas de ahorro y cuentas corrientes.
-* Depósitos de fondos.
-* Retiros con reglas específicas según el tipo de cuenta.
-* Consulta de saldos.
-* Búsqueda de cuentas por número de cuenta.
-* Cálculo del total de fondos administrados.
-* Ordenamiento de cuentas según su saldo.
-* Prevención de cuentas duplicadas.
-* Manejo de excepciones para entradas inválidas.
+## ⚙️ Características
 
-## Estructura del proyecto
+* Crear cuentas de ahorro y corrientes
+* Realizar depósitos de fondos
+* Realizar retiros con validaciones según el tipo de cuenta
+* Consultar saldo de cuentas
+* Buscar cuentas por número de cuenta
+* Calcular el total de fondos administrados
+* Ordenar cuentas por saldo
+* Evitar cuentas duplicadas
+* Manejo de excepciones para entradas inválidas
 
-### CuentaBancaria
+---
 
-Clase abstracta que contiene los atributos y comportamientos comunes de todas las cuentas:
+## 🏗️ Arquitectura del sistema
 
-* Número de cuenta.
-* Titular.
-* Saldo.
-* Depósito de fondos.
-* Consulta de saldo.
-* Método abstracto para retiros.
+El sistema está compuesto por los siguientes elementos:
 
-### CuentaAhorro
+* **CuentaBancaria (abstracta)** → clase base con atributos y comportamiento común
+* **CuentaAhorro** → permite retiros solo si hay saldo suficiente
+* **CuentaCorriente** → permite sobregiro con límite definido
+* **Transferible (interfaz)** → define operaciones de transferencia
+* **GestorBanco** → administra y organiza todas las cuentas
 
-Implementa una cuenta que solo permite retiros cuando existen fondos suficientes.
+---
 
-### CuentaCorriente
-
-Implementa una cuenta que permite sobregiros hasta un límite de endeudamiento definido.
-
-### Transferible
-
-Interfaz que define la capacidad de realizar transferencias entre cuentas bancarias.
-
-### GestorBanco
-
-Clase encargada de administrar las cuentas registradas en el sistema.
-
-Permite:
-
-* Agregar cuentas.
-* Buscar cuentas.
-* Mostrar información de las cuentas.
-* Calcular fondos totales.
-* Ordenar cuentas por saldo.
-
-## Ejemplo de uso
+## 💻 Ejemplo de uso
 
 ```java
 GestorBanco gestor = new GestorBanco();
 
-gestor.agregarCuenta(
-    new CuentaAhorro("Allan", "CA001", 1500)
-);
-
-gestor.agregarCuenta(
-    new CuentaCorriente("Jeremy", "CC001", 800)
-);
+gestor.agregarCuenta(new CuentaAhorro("Allan", "CA001", 1500));
+gestor.agregarCuenta(new CuentaCorriente("Jeremy", "CC001", 800));
 
 gestor.mostrarCuentas();
 ```
 
-## Conceptos aplicados
+---
 
-* Encapsulamiento.
-* Herencia.
-* Polimorfismo.
-* Abstracción.
-* Interfaces.
-* Colecciones (`ArrayList`).
-* Expresiones Lambda.
-* Manejo de excepciones.
+## 🎯 Objetivo del proyecto
 
-## Requisitos
+Este proyecto tiene como objetivo reforzar conceptos avanzados de POO en Java, incluyendo herencia, polimorfismo, abstracción, interfaces y manejo de colecciones.
 
-* Java 17 o superior.
-* IDE compatible con Java (NetBeans, IntelliJ IDEA o Eclipse).
+---
 
-## Autor
-<center>
-    <p>ChessDW</p>
-</center>
-Proyecto desarrollado con fines educativos para reforzar conceptos de Programación Orientada a Objetos en Java.
+## 🧠 Conceptos aplicados
+
+* Encapsulamiento
+* Herencia
+* Polimorfismo
+* Abstracción
+* Interfaces
+* Colecciones (`ArrayList`)
+* Expresiones Lambda
+* Manejo de excepciones
+
+---
+
+## 👨‍💻 Autor
+
+**ChessDW**
+
+Proyecto desarrollado con fines educativos para el aprendizaje de Programación Orientada a Objetos en Java.
