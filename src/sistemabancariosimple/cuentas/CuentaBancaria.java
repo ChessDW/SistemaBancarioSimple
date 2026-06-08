@@ -48,12 +48,6 @@ public abstract class CuentaBancaria implements Transferible{
         saldo += monto;
     }
 
-    public final double consultarSaldo() {
-        // no le veo mucho sentido a este método porque al final de cuentas, es lo mismo que un getter
-        // lo pongo por cumplir con las indicaciones
-        return this.getSaldo();
-    }
-
     protected CuentaBancaria(String titular, String numeroCuenta, double saldo) {
         this.setNumeroCuenta(numeroCuenta);
         this.setTitular(titular);
