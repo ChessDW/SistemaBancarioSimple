@@ -88,6 +88,6 @@ gestor.mostrarCuentas();
 
 ## Autor
 <center>
-ChessDW
-Proyecto desarrollado con fines educativos para reforzar conceptos de Programación Orientada a Objetos en Java.
+    <p>ChessDW</p>
 </center>
+Proyecto desarrollado con fines educativos para reforzar conceptos de Programación Orientada a Objetos en Java.
